@@ -1,0 +1,160 @@
+<!--Cards-->
+    <?php $markplaces = '
+                                        <div id="Cards" class="card d-flex justify-content-center align-items-center text-center w-25">
+                                            <br>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" fill="#F0A820" class="bi bi-award" viewBox="0 0 16 16">
+                                                    <path id="Caminho_80" d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z"/>
+                                                    <path id="Caminho_80" d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/>
+                                                </svg>
+                                                <div class="card-body">
+                                                    <span class="CardTexto">
+                                                        <h5 class="card-title">Plano Ouro</h5>
+                                                    </span>
+                                                    <span>
+                                                        <a href="https://wa.me/558299940437?text=Oi%2C%20tudo%20bem%3F%20Vi%20seu%20an%C3%BAncio%20no%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." id="LinkCards" style="background: var(--background-vendx); border: none;" class="btn btn-primary w-100">Saiba Mais</a>
+                                                    </span>
+                                                </div>
+                                        </div>
+    '
+    ?>
+    <?php $consuultoria = '<div id="Cards" class="card d-flex justify-content-center align-items-center text-center w-25">
+                                            <br>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" fill="#70d1f4" class="bi bi-award" viewBox="0 0 16 16">
+                                                    <path id="Caminho_80" d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z"/>
+                                                    <path id="Caminho_80" d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/>
+                                                </svg>
+                                                <div class="card-body">
+                                                    <span class="CardTexto">
+                                                        <h5 class="card-title">Plano Diamante</h5>
+                                                    </span>
+                                                    <span>
+                                                        <a href="https://wa.me/558299940437?text=Oi%2C%20tudo%20bem%3F%20Vi%20seu%20an%C3%BAncio%20no%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." id="LinkCards" style="background: #70d1f4; border: none;" class="btn btn-primary w-100">Saiba Mais</a>
+                                                    </span>
+                                                </div>
+                                        </div>
+    '
+    ?>
+    <?php $ads = '
+        <div id="Cards" class="card d-flex justify-content-center align-items-center text-center w-25">
+                                            <br>
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" fill="#c0c0c0" class="bi bi-award" viewBox="0 0 16 16">
+                                                    <path id="Caminho_80" d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68zm1.196 1.193.684 1.365 1.086 1.072L12.387 6l.248 1.506-1.086 1.072-.684 1.365-1.51.229L8 10.874l-1.355-.702-1.51-.229-.684-1.365-1.086-1.072L3.614 6l-.25-1.506 1.087-1.072.684-1.365 1.51-.229L8 1.126l1.356.702z"/>
+                                                    <path id="Caminho_80" d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/>
+                                                </svg>
+                                                <div class="card-body">
+                                                    <span class="CardTexto">
+                                                        <h5 class="card-title">Plano Prata</h5>
+                                                    </span>
+                                                    <span>
+                                                        <a href="https://wa.me/558299940437?text=Oi%2C%20tudo%20bem%3F%20Vi%20seu%20an%C3%BAncio%20no%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." id="LinkCards" style="background: #c0c0c0; border: none;" class="btn btn-primary w-100">Saiba Mais</a>
+                                                    </span>
+                                                </div>
+                                        </div>
+    '
+    ?>
+<!--Cards-->
+<!--Contato-->
+    <?php $contatoo = '
+        <section class="d-flex justify-content-center align-items-center" id="heigthmobile" style="height: 34rem;">
+                    <article id="Mobilerede" style="background: var(--azul-vm);" class=" container-md d-flex justify-content-evenly  align-items-center">
+                        <!--Texto-->
+                            <div>
+                                <span id="SessaoTexto" class="text-light textocontatomobile">
+                                    <h4>Entre em</h4>
+                                    <h3 style="color: var(--amarelo-vm); font-weight: 750;">Contato Conosco</h3>
+                                    <br>
+                                    <span class="textodesktop">
+                                        <p>Temos uma equipe altamente capacitada para atendê-</p>
+                                        <p>los, com as melhores soluções personalizadas para o seu</p>
+                                        <p>negócio.</p>
+                                    </span>
+                                    <span class="textomobile text-center">
+                                        <p>Temos uma equipe altamente capacitada para atendê- los, com as melhores soluções personalizadas para o seu negócio.</p>
+                                    </span>
+                                    <br>
+                                    <button id="Btnconato03" type="button" class="btn btn-outline-light">Contato</button>
+                                </span>
+                            </div>
+                        <!--Texto-->
+                        <!--img-->
+                            <div id="heigthmobile" class="SectionContato">
+                                <span id="Mobileimgcontato" class="position-relative" style="bottom: 10rem;">
+                                    <img  class="w-100" src="./img/home-entre-em-contato.webp" alt="">
+                                </span> 
+                            </div>
+                        <!--img-->
+                    </article>
+                </section>
+    '
+    ?>
+<!--Contato-->
+<!--Formulario-->
+    <?php $formulario = '
+        <section id="formulario" class="formulario">
+                    <article class="container-md">
+                        <!--Texto-->
+                        <div>
+                            <span class="d-flex flex-column align-items-center text-center">
+                                <!--Titulo-->
+                                    <h4">Entre em contato</h4>
+                                    <h3 style="color: var(--azul-vm); font-weight: 750;">Tire suas dúvidas</h3>
+                                <!--Titulo-->
+                                <!--Texto-->
+                                    <span>
+                                        <p>Estamos prontos para oferecer a você um atendimento ágil e eficiente.</p>
+                                    </span>
+                                <!--Texto-->
+                            </span>  
+                        </div>
+                        <!--Texto-->
+                        <br>
+                        <!--Formulario-->
+                        <div class="d-flex justify-content-end align-items-center">
+                            <section id="pwrcrm"><form id="pwrcrmform"><input type="hidden" value="vm br4sil706" id="pwrCmpnHsh" name="pwrCmpnHsh"><input type="hidden" value="mQJJMxQq" id="pwrFrmCode" name="pwrFrmCode"><input type="hidden" value="1" id="pwrPplnClmn" name="pwrPplnClmn"><input type="hidden" value="19546" id="pwrLdSrc" name="pwrLdSrc"><div class="pwrcrmInputCont"><label for="pwrClntNm">Nome<strong>*</strong></label><input type="text" required="required" id="pwrClntNm" name="pwrClntNm"></div><div class="pwrcrmInputCont"><label for="pwrCltPhn">Telefone<strong>*</strong></label><input type="tel" required="required" placeholder="(__) _____-____" maxlength="11" class="phone_mask" id="pwrCltPhn" name="pwrCltPhn"></div><div class="pwrcrmInputCont"><label for="pwrClntMl">E-mail<strong>*</strong></label><input type="email" required="required" id="pwrClntMl" name="pwrClntMl"></div><div class="pwrcrmInputCont"><label for="pwrStt">Estado<strong>*</strong></label><select required="required" id="pwrStt" name="pwrStt"><option value="0">Selecione o estado</option></select></div><div class="pwrcrmInputCont"><label for="pwrCt">Cidade<strong>*</strong></label><select required="required" id="pwrCt" name="pwrCt"><option value="0">Selecione a cidade</option></select></div><button type="submit">Salvar</button></form></section>
+                        </div>    
+                        <!--Formulario-->
+                    </article>
+                </section>
+            <!--Formulario-->
+    '
+    ?>
+<!--Formulario-->
+<!--Redes Sociais--> 
+    <?php $redes = '
+       <section style="background: var(--azul-vm);">
+                    <article id="Mobilerede2" class="container-md p-4 d-flex justify-content-evenly align-items-center">
+                        <!--Texto-->
+                            <div class="text-light">
+                                <h4>Fique Ligado nas nossas</h4>
+                                <h3 style="color: var(--amarelo-vm); font-weight: 750;">REDES SOCIAIS</h3>
+                                <span class="textodesktop">
+                                    <p>AAcompanhe nossas publicações e esteja sempre atualizado sobre as tendências</p>
+                                    <p>e inovações que impulsionam o universo das associações.</p>
+                                </span>
+                                <span class="textomobile text-center">
+                                    <p>Acompanhe nossas publicações e esteja sempre atualizado sobre as tendências e inovações que impulsionam o universo das associações.</p>
+                                </span>
+                            </div>
+                        <!--Texto-->
+                        <!--Icons-->
+                            <div>
+                                <span>
+                                    <ul id="IconsHeader" class="d-flex flex-row">
+                                        <li>
+                                            <a target="_blank" href="https://www.instagram.com/vmbrasil_protecaoveicular?igsh=MXQwMGg4OW11YXFzaA%3D%3D&utm_source=qr"><svg id="icons02" xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" style="fill: #F0A820;transform: ;msFilter:;"><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248zm0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008z"></path><circle cx="16.806" cy="7.207" r="1.078"></circle><path d="M20.533 6.111A4.605 4.605 0 0 0 17.9 3.479a6.606 6.606 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.554 6.554 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.585 6.585 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71 0 2.442 0 2.753.056 3.71.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.615 6.615 0 0 0 2.186-.419 4.613 4.613 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.581 6.581 0 0 0-.421-2.217zm-1.218 9.532a5.043 5.043 0 0 1-.311 1.688 2.987 2.987 0 0 1-1.712 1.711 4.985 4.985 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a4.96 4.96 0 0 1-1.669-.311 2.985 2.985 0 0 1-1.719-1.711 5.08 5.08 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654 0-2.437 0-2.686.053-3.655a5.038 5.038 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5.01 5.01 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a4.96 4.96 0 0 1 1.67.311 2.991 2.991 0 0 1 1.712 1.712 5.08 5.08 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655 0 2.436 0 2.698-.043 3.654h-.011z"></path></svg></a>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="https://www.linkedin.com/company/vm-brasil-protecao-veicular"><svg id="icons02" xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" style="fill: #F0A820;transform: ;msFilter:;"><circle cx="4.983" cy="5.009" r="2.188"></circle><path d="M9.237 8.855v12.139h3.769v-6.003c0-1.584.298-3.118 2.262-3.118 1.937 0 1.961 1.811 1.961 3.218v5.904H21v-6.657c0-3.27-.704-5.783-4.526-5.783-1.835 0-3.065 1.007-3.568 1.96h-.051v-1.66H9.237zm-6.142 0H6.87v12.139H3.095z"></path></svg></a>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="https://www.youtube.com/@vmbrasilpv"><svg id="icons02" xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" style="fill: #F0A820;transform: ;msFilter:;"><path d="M21.593 7.203a2.506 2.506 0 0 0-1.762-1.766C18.265 5.007 12 5 12 5s-6.264-.007-7.831.404a2.56 2.56 0 0 0-1.766 1.778c-.413 1.566-.417 4.814-.417 4.814s-.004 3.264.406 4.814c.23.857.905 1.534 1.763 1.765 1.582.43 7.83.437 7.83.437s6.265.007 7.831-.403a2.515 2.515 0 0 0 1.767-1.763c.414-1.565.417-4.812.417-4.812s.02-3.265-.407-4.831zM9.996 15.005l.005-6 5.207 3.005-5.212 2.995z"></path></svg></a>
+                                        </li>
+                                    </ul>
+                                </span>
+                            </div>
+                        <!--Icons-->
+                    </article>
+                </section> 
+    '
+    ?>
+<!--Redes Sociais--> 
